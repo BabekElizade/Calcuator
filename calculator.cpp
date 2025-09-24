@@ -1,6 +1,4 @@
 #include <iostream>
-#include <string>
-#include <ctime>
 using namespace std;
 int operationSelector(int operationNumber, int x, int y){
     switch(operationNumber){
@@ -45,4 +43,5 @@ while(true){
     int result = operationSelector(operation_num, x_num, y_num);
     cout << "Result: " << result << endl;
 }
+
 }
